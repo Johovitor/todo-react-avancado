@@ -1,0 +1,28 @@
+* { box-sizing: border-box; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin: 0;
+  background: #f8f8fb;
+  color: #222;
+  padding: 16px;
+}
+.app { max-width: 720px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 16px; }
+h1 { margin: 8px 0; font-size: 1.5rem; }
+main { background: white; padding: 12px; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,0.06); }
+form { display: flex; gap: 8px; margin-bottom: 12px; }
+input[type="text"] { flex: 1; padding: 8px; border-radius: 6px; border: 1px solid #ddd; }
+button { padding: 8px 12px; border-radius: 6px; border: none; cursor: pointer; }
+button.primary { background: #3b82f6; color: white; }
+.todo-list { list-style: none; padding: 0; margin: 0; }
+.todo-item { display:flex; align-items:center; justify-content:space-between; gap: 8px; padding: 8px; border-bottom: 1px solid #f0f0f0; }
+.todo-left { display:flex; gap: 8px; align-items:center; }
+.todo-title { max-width: 80%; word-break: break-word; }
+.todo-title.done { text-decoration: line-through; color: #999; }
+.filters { display:flex; gap:8px; margin-bottom:8px; flex-wrap:wrap; }
+.filter-btn { padding:6px 10px; border-radius:6px; border:1px solid #eee; background:white; cursor:pointer; }
+.filter-btn.active { border-color:#3b82f6; color:#3b82f6; font-weight:600; }
+.meta { margin-top:8px; font-size:0.9rem; color:#666; }
+@media(min-width:640px){
+  h1 { font-size:2rem; }
+}
